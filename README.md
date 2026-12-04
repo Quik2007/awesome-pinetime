@@ -83,6 +83,8 @@ support: ✅ yes · ➖ partial / version-dependent / unconfirmed · ❌ no.
 ## Watchfaces & Tools
 
 - [GTKWatchFace](https://codeberg.org/MorsMortium/GTKWatchFace) - A themeable **GTK3** watchface generator (Python/C/C++, Linux) that renders designs and converts them into C++ code and font files to compile into **InfiniTime**. `GPL-3.0`
+- [Papier for InfiniTime](https://github.com/Norulab/InfiniTime/releases/tag/papier-v1.0.0) - An experimental PineTime firmware with a serif watch face, weekday, date and 12- or 24-hour time. `GPL-3.0`
+- [Papier for wasp-os](https://github.com/Norulab/wasp-os/releases/tag/papier-v1.0.0) - A 24-hour serif watch face with weekday and date, available as a MicroPython module for PineTime watches running wasp-os. `LGPL-3.0-or-later`
 - [ZephyrLabs/Watchfaces](https://github.com/ZephyrLabs/Watchfaces) - A community collection of ready-made watchfaces for the PineTime. `GPL-3.0`
 - [InfinitimeExplorer](https://github.com/joaquimorg/InfinitimeExplorer) - A file explorer for browsing the InfiniTime on-device filesystem. *(no license file)*
 - [bluetooth-clocks](https://github.com/koenvervloesem/bluetooth-clocks) - Python library and CLI to read and set the time on Bluetooth LE clocks, including InfiniTime/PineTime. `MIT`
